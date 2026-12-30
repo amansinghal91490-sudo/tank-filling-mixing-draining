@@ -1,0 +1,21 @@
+# Tank Process HMI Documentation
+
+## Overview
+The HMI provides an operator interface for the tank filling, mixing and draining process.
+
+## Main Functions
+- Start and Stop process controls
+- Tank-level status visualisation
+- Filling valve status
+- Mixing motor status
+- Draining valve status
+- Process monitoring
+
+## PLC Interface
+The HMI is associated with the Delta PLC tank automation program.
+
+## Development Tool
+Delta DOP HMI Emulator
+
+## Project Status
+HMI screen developed. Runtime and physical hardware validation to be documented separately.

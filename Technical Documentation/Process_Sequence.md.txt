@@ -1,0 +1,31 @@
+# Tank Filling, Mixing & Draining — Process Sequence
+
+## 1. Process Start
+The operator initiates the system using the Start push button (X0). The process running status is controlled by internal bit M0.
+
+## 2. Tank Filling
+- The PLC monitors the low-level, level-1 and high-level sensors.
+- Filling valves SV1 (Y1) and SV2 (Y2) operate according to the programmed sensor conditions.
+- Filling is controlled automatically based on tank-level feedback.
+
+## 3. Mixing
+- High-level detection initiates the mixing timer T0.
+- Mixing motor Y0 operates during the configured mixing period.
+- Timer completion determines the transition to the draining stage.
+
+## 4. Draining
+- After mixing completion, draining valve SV3 (Y3) is activated according to the PLC sequence.
+- The process stops draining according to the programmed level and stop conditions.
+
+## 5. Main Devices
+- X0: Start
+- X1: Stop
+- X2: Low-level sensor
+- X3: Level-1 sensor
+- X4: High-level sensor
+- Y0: Mixing motor
+- Y1: SV1 filling valve
+- Y2: SV2 filling valve
+- Y3: SV3 draining valve
+- T0: Mixing timer
+- M0: Process ON
